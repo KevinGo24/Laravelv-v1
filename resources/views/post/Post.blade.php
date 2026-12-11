@@ -7,6 +7,6 @@
     <title>Post</title>
 </head>
 <body>
-    <h2>Este es el primer post</h2>
+    <h2>Este es el primer post {{$id}}</h2>
 </body>
 </html>
